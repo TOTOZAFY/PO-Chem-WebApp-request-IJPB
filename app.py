@@ -3701,9 +3701,9 @@ def render_form():
 
     is_french_interface = st.session_state.get("language", "fr") == "fr"
     hero_title = (
-        "Plateforme OV-Chimie-Métabolisme"
+        "Plateforme OV-Chimie-Métabolisme - IJPB - INRAE Versailles-Saclay"
         if is_french_interface
-        else "OV-Chimie-Metabolism Platform"
+        else "OV-Chimie-Metabolism Platform - IJPB - INRAE Versailles-Saclay"
     )
     hero_subtitle = (
         "Gestion des demandes et prestations analytiques"
