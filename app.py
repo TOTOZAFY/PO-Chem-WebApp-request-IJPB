@@ -3703,7 +3703,7 @@ def render_form():
     hero_title = (
         "Plateforme OV-Chimie-Métabolisme - IJPB - INRAE Versailles-Saclay"
         if is_french_interface
-        else "OV-Chimie-Metabolism Platform - IJPB - INRAE Versailles-Saclay"
+        else "OV-Chemistry-Metabolism Platform - IJPB - INRAE Versailles-Saclay"
     )
     hero_subtitle = (
         "Gestion des demandes et prestations analytiques"
